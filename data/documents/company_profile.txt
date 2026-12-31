@@ -1,0 +1,28 @@
+ENTREPRISE : TechMaintenance
+
+PRESENTATION :
+TechMaintenance est une PME de 20 salariés spécialisée
+dans la maintenance des équipements industriels.
+
+SERVICES :
+- Maintenance préventive.
+- Maintenance corrective.
+- Diagnostic des pannes.
+- Formation des techniciens.
+
+ZONE D'INTERVENTION :
+Île-de-France uniquement.
+
+HORAIRES :
+Du lundi au vendredi, de 8h à 18h.
+
+DELAIS D'INTERVENTION :
+- Intervention standard : 48 heures.
+- Intervention urgente : 1 heures.
+
+TARIFICATION :
+- Diagnostic standard : 150 euros HT.
+- Intervention technique : 90 euros HT par heure.
+
+CONTACT :
+contact@techmaintenance.example

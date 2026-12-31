@@ -1,0 +1,11 @@
+MAINTENANCE PREVENTIVE :
+Les équipements industriels doivent être contrôlés tous les 3 mois.
+
+MAINTENANCE CORRECTIVE :
+Chaque panne doit faire l'objet d'un rapport technique.
+
+PIECES DE RECHANGE :
+Les pièces critiques doivent être disponibles en stock.
+
+RAPPORT D'INTERVENTION :
+Le technicien doit transmettre son rapport dans les 24 heures suivant l'intervention.

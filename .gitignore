@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ChromaDB - Local vector database
+data/chroma_db/
+
+# Local ticket database
+data/tickets.db*
