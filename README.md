@@ -4,7 +4,7 @@ Assistant IA documentaire et métier destiné aux entreprises,
 basé sur une architecture RAG et un workflow agentique.
 
 ## Contexte métier
-Une application TechMaintenance pour les entreprises 
+Une application pour les entreprises 
 spécialisées dans la maintenance industrielle.
 
 L'objectif est de faciliter l'accès aux connaissances internes
