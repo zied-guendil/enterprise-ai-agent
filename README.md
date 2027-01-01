@@ -5,7 +5,7 @@ basé sur une architecture RAG et un workflow agentique.
 
 ## Contexte métier
 
-Le projet repose sur TechMaintenance, une entreprise fictive
+Le projet repose sur TechMaintenance, une entreprise 
 spécialisée dans la maintenance industrielle.
 
 L'objectif est de faciliter l'accès aux connaissances internes
