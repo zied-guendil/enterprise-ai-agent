@@ -155,7 +155,7 @@ Résultats de l'évaluation initiale sur cinq questions :
 Zied Guendil
 
 Développeur Full Stack Senior — IA générative & Agentic AI.
-Docteur en intelligence artificielle et Machine Learning.
+Docteur en Machine Learning.
 
 ## Version
 
