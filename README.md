@@ -84,7 +84,6 @@ GROQ_MODEL=openai/gpt-oss-20b
 
 Adapter le modèle à ceux disponibles sur votre compte Groq.
 
-Ne jamais publier le fichier `.env` ni les clés API.
 
 ## Indexation documentaire
 
@@ -131,7 +130,6 @@ python app/main.py
 python -m pytest -q
 ```
 
-Résultat obtenu : 15 tests unitaires réussis.
 
 ## Évaluation du retrieval
 
@@ -158,4 +156,4 @@ Docteur en Machine Learning.
 
 ## Version
 
-v0.1.0 — MVP fonctionnel en environnement local.
+v0.1.0 — MVP.
